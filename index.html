@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fundex</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav">
+      <div class="logo">Fundex</div>
+      <a class="btn ghost" href="#waitlist">Waitlist</a>
+    </nav>
+
+    <section class="hero">
+      <h1>Instant money transfers. Built for growth.</h1>
+      <p>Fundex kombiniert schnelle, günstige Payments mit smartem Vermögensaufbau — alles in einer App.</p>
+      <div class="actions">
+        <a class="btn" href="#waitlist">Join the waitlist</a>
+        <a class="btn ghost" href="#features">Features</a>
+      </div>
+    </section>
+  </header>
+
+  <main class="wrap">
+    <section id="features" class="grid">
+      <div class="card">
+        <h2>Instant Transfers</h2>
+        <p>Geld in Sekunden senden — weltweit.</p>
+      </div>
+      <div class="card">
+        <h2>Smart Investing</h2>
+        <p>Einfach investieren und wachsen — ohne Overload.</p>
+      </div>
+      <div class="card">
+        <h2>Secure by Design</h2>
+        <p>Bank-Grade Security & moderne Verschlüsselung.</p>
+      </div>
+    </section>
+
+    <section id="waitlist" class="waitlist">
+      <h2>Get early access</h2>
+      <p>Trag dich ein — wir informieren dich als erstes.</p>
+
+      <!-- SUPER EINFACH: mailto (ohne Backend) -->
+      <form action="mailto:you@yourmail.com" method="post" enctype="text/plain">
+        <input required type="email" name="email" placeholder="deine@email.com" />
+        <button class="btn" type="submit">Join</button>
+      </form>
+
+      <small class="note">Später können wir das Formular auf Google Sheets / Tally / Mailchimp umstellen.</small>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© <span id="y"></span> Fundex</span>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
